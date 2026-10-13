@@ -12,9 +12,24 @@ The official name, logos and icons of [Open Annihilation](https://github.com/ope
 |---|---|---|
 | [`logos/open-annihilation-header.png`](logos/open-annihilation-header.png) | 1728 × 592 | <img src="logos/open-annihilation-header.png" width="320"> |
 | [`logos/open-annihilation-logo.png`](logos/open-annihilation-logo.png) | 1837 × 342 | <img src="logos/open-annihilation-logo.png" width="320"> |
-| [`logos/open-annihilation-icon.png`](logos/open-annihilation-icon.png) | 1024 × 1024 | <img src="logos/open-annihilation-icon.png" width="96"> |
-| [`logos/open-annihilation-icon-compact.png`](logos/open-annihilation-icon-compact.png) | 1024 × 1024 | <img src="logos/open-annihilation-icon-compact.png" width="96"> |
-| [`logos/open-annihilation-icon-600.png`](logos/open-annihilation-icon-600.png) | 600 × 600 | <img src="logos/open-annihilation-icon-600.png" width="96"> |
+| [`logos/open-annihilation-icon.png`](logos/open-annihilation-icon.png), The app | 1250 × 1250 | <img src="logos/open-annihilation-icon.png" width="96"> |
+| [`logos/open-annihilation-icon-1024.png`](logos/open-annihilation-icon-1024.png) | 1024 × 1024 | |
+| [`logos/open-annihilation-icon-512.png`](logos/open-annihilation-icon-512.png) | 512 × 512 | |
+| [`logos/open-annihilation-icon-256.png`](logos/open-annihilation-icon-256.png) | 256 × 256 | |
+| [`logos/open-annihilation-icon-128.png`](logos/open-annihilation-icon-128.png) | 128 × 128 | |
+| [`logos/open-annihilation-icon-96.png`](logos/open-annihilation-icon-96.png) | 96 × 96 | |
+| [`logos/open-annihilation-mods-icon.png`](logos/open-annihilation-mods-icon.png), Mods (the Library) | 1250 × 1250 | <img src="logos/open-annihilation-mods-icon.png" width="96"> |
+| [`logos/open-annihilation-mods-icon-1024.png`](logos/open-annihilation-mods-icon-1024.png) | 1024 × 1024 | |
+| [`logos/open-annihilation-mods-icon-512.png`](logos/open-annihilation-mods-icon-512.png) | 512 × 512 | |
+| [`logos/open-annihilation-mods-icon-256.png`](logos/open-annihilation-mods-icon-256.png) | 256 × 256 | |
+| [`logos/open-annihilation-mods-icon-128.png`](logos/open-annihilation-mods-icon-128.png) | 128 × 128 | |
+| [`logos/open-annihilation-mods-icon-96.png`](logos/open-annihilation-mods-icon-96.png) | 96 × 96 | |
+| [`logos/open-annihilation-settings-icon.png`](logos/open-annihilation-settings-icon.png), Settings | 1250 × 1250 | <img src="logos/open-annihilation-settings-icon.png" width="96"> |
+| [`logos/open-annihilation-settings-icon-1024.png`](logos/open-annihilation-settings-icon-1024.png) | 1024 × 1024 | |
+| [`logos/open-annihilation-settings-icon-512.png`](logos/open-annihilation-settings-icon-512.png) | 512 × 512 | |
+| [`logos/open-annihilation-settings-icon-256.png`](logos/open-annihilation-settings-icon-256.png) | 256 × 256 | |
+| [`logos/open-annihilation-settings-icon-128.png`](logos/open-annihilation-settings-icon-128.png) | 128 × 128 | |
+| [`logos/open-annihilation-settings-icon-96.png`](logos/open-annihilation-settings-icon-96.png) | 96 × 96 | |
 
 Open Annihilation is an independent project and is not affiliated with or
 endorsed by the owners of Total Annihilation, Total Annihilation: Kingdoms or
